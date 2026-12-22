@@ -1,0 +1,2 @@
+1roA.xlsm: 33 celda(s) de respuesta vacías: no se cuentan en la matriz (igual que el formato oficial). Si el estudiante no respondió, registre «SIN RESPUESTA».
+4toC.xlsm: 1 respuesta(s) mal marcadas (valor que no corresponde a la pregunta). Se contaron como INCORRECTA (de marcar) o INADECUADA (de desarrollo). Están en «Por corregir».
